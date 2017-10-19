@@ -9,5 +9,3 @@ Facebook API information https://developers.facebook.com/docs/places/web/search
 
 TripAdvisor information around coordinates https://developer-tripadvisor.com/content-api/documentation/location_mapper/
 TripAdvisor information about a place https://developer-tripadvisor.com/content-api/documentation/location/
-
-Bar merging location threshold is made in consideration of this chart https://en.wikipedia.org/wiki/Decimal_degrees#Precision
